@@ -43,8 +43,8 @@ brew install ffmpeg
 ### Install and Run
 
 ```bash
-git clone https://github.com/linttian/english-learning.git
-cd english-learning
+git clone https://github.com/linttian/english-practice.git
+cd english-practice
 
 # CPU-only (default PyPI wheels)
 uv sync
